@@ -1,0 +1,188 @@
+.topo{
+text-align: center;
+padding: 20px 0px;
+width: 100%;
+background-color: black;
+
+
+}
+
+a{
+ margin: 0px 35px;
+ text-decoration:  none;
+ color: white;
+ width:100%; 
+ height: 75px;  
+}
+
+.SINOPSE{
+font-family: monospace;
+padding: 50px 20px;
+width: 100%;
+text-align:center;
+width: 1024px;
+margin: 0 auto;
+
+}
+
+.capa{
+height: calc(100vh - 74px);
+height: 100%;
+width: 100%;
+
+}
+
+#super{
+font-size:36px;
+margin-top: 30px;
+}
+
+#sinopse{
+font-family: 28px;  
+margin-bottom: 50px;  
+}
+
+.lois{
+font-family: 20px;  
+margin-bottom: 12px; 
+}
+
+.canais{
+text-align: center;
+padding: 50px 20px;
+font-size:28px;
+margin-bottom: 50px;
+color: white;
+background-color:#353C51;
+}
+
+.HBO{
+width: 80%;
+width: 1024px;
+display:flex;
+margin: 0 auto; 
+margin-top: 50px;
+}
+
+.MAX{
+font-size: 20px;
+width: 800px;
+text-align: center;
+margin: 0 auto;
+padding: 50px 20px;    
+color: white;
+}
+
+#temporadas{
+font-size: 28px;
+text-align: center;
+
+}
+
+.Temporadas{
+width: 100%;
+text-align:center;
+margin-bottom: 50px;
+background-color: white;
+
+
+}
+
+#top{
+font-size: 20px;
+color: black;
+padding: 20px;
+
+}
+
+#topo{
+font-size: 20px;
+color:black;
+margin-bottom: 10px;
+}
+
+#tempo{
+font-size: 20px;
+color:black;
+margin-bottom: 10px;
+}
+
+#tyler{
+font-size: 20px;
+color:black;
+margin-bottom: 10px;
+
+}
+
+.paragrafo-temporadas{
+font-size: 16px;
+color: black;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+
+}
+
+.Titulo-imag{
+ font-size: 28px; 
+ margin: 0 auto; 
+ text-align: center; 
+ color: white;
+ background-color: #353C51; 
+}
+
+#imagens-serie{
+    
+  overflow-x: scroll; 
+ overflow-y: hidden; 
+ height: 170px; 
+ text-align: center; 
+ white-space: nowrap; 
+ width: 600px; 
+ max-width: 100%;
+ margin: 0 auto;
+
+}
+
+.cores{
+
+ background-color: #353C51; 
+
+
+
+}
+
+.todas-imagens{
+ width: 200px; 
+ height: 150px; 
+ display: inline-block; 
+ margin-right: 10px; 
+ object-fit: cover;
+ 
+  
+}
+
+.botao {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  text-align: center;
+  
+  
+}
+
+
+
+footer {
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  padding: 10px 0;
+
+}
+
+span{
+color: red;
+}
+
+ 
